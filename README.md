@@ -18,7 +18,15 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=c,cpp,python,html,css,js,git,github,vscode&theme=dark" />
+### 💻 Languages
+
+<img src="https://skillicons.dev/icons?i=c,cpp,python,html,css,js&theme=dark" />
+
+<br/><br/>
+
+### 🛠️ Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
 
 </div>
 
