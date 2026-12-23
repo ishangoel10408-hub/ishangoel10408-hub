@@ -59,14 +59,14 @@
 
 ---
 
-## 🐍 My Contribution Graph
+## 👾 Pac-Man Contribution Graph
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ishangoel10408-hub/ishangoel10408-hub/gh-pages/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ishangoel10408-hub/ishangoel10408-hub/gh-pages/github-contribution-grid-snake.svg">
-  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/ishangoel10408-hub/ishangoel10408-hub/gh-pages/github-contribution-grid-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ishangoel10408-hub/ishangoel10408-hub/gh-pages/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ishangoel10408-hub/ishangoel10408-hub/gh-pages/pacman-contribution-graph.svg">
+  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/ishangoel10408-hub/ishangoel10408-hub/gh-pages/pacman-contribution-graph.svg">
 </picture>
 
 </div>
