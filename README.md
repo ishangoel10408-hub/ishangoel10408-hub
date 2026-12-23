@@ -111,14 +111,14 @@
 
 <a href="https://github.com/ishangoel10408-hub/Student-Record-AI-C">
   <img
-    src="https://github-readme-stats.vercel.app/api/pin/?username=ishangoel10408-hub&repo=Student-Record-AI-C&theme=tokyonight&hide_border=true"
+    src="https://github-readme-stats.vercel.app/api/pin/?username=ishangoel10408-hub&repo=Student-Record-AI-C&theme=tokyonight&hide_border=true&show_description=false"
     width="48%"
     alt="Student Record AI"
   />
 </a>
 <a href="https://github.com/MayankPradhan-hub/Wanderoot-Cafe">
   <img
-    src="https://github-readme-stats.vercel.app/api/pin/?username=MayankPradhan-hub&repo=Wanderoot-Cafe&theme=tokyonight&hide_border=true"
+    src="https://github-readme-stats.vercel.app/api/pin/?username=MayankPradhan-hub&repo=Wanderoot-Cafe&theme=tokyonight&hide_border=true&show_description=false"
     width="48%"
     alt="Wanderoot Cafe"
   />
