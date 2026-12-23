@@ -74,14 +74,19 @@
 
 ---
 
-## 🏆 GitHub Achievements
+## 🏆 Developer Overview
 
 <div align="center">
 
-<img
-  src="https://github-profile-trophy-liard-delta.vercel.app/?username=ishangoel10408-hub&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7"
-  alt="Ishan Goel GitHub Trophies"
-/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ishangoel10408-hub&theme=tokyonight" width="100%" />
+
+<br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ishangoel10408-hub&theme=tokyonight" width="32%" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ishangoel10408-hub&theme=tokyonight" width="32%" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ishangoel10408-hub&theme=tokyonight&utcOffset=5.5" width="32%" />
 
 </div>
 
