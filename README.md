@@ -78,7 +78,7 @@
 <div align="center">
 
 <img 
-  src="./profile-3d-contrib/profile-night-rainbow.svg"
+  src="./profile-3d-contrib/profile-night-green.svg"
   width="100%"
   alt="Ishan Goel 3D Contribution Calendar"
 />
