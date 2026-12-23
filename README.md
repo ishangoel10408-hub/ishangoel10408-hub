@@ -113,7 +113,6 @@
   <img
     src="https://github-readme-stats.vercel.app/api/pin/?username=ishangoel10408-hub&repo=Student-Record-AI-C&theme=tokyonight&hide_border=true"
     width="48%"
-    height="150"
     alt="Student Record AI"
   />
 </a>
@@ -121,7 +120,6 @@
   <img
     src="https://github-readme-stats.vercel.app/api/pin/?username=MayankPradhan-hub&repo=Wanderoot-Cafe&theme=tokyonight&hide_border=true"
     width="48%"
-    height="150"
     alt="Wanderoot Cafe"
   />
 </a>
