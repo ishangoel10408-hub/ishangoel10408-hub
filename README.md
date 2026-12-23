@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./Neon%20Tech%20Portfolio%20Banner.png" width="100%" alt="Ishan Goel GitHub Banner"/>
+</p>
+
 <div align="center">
 
 # 👋 Hey, I'm Ishan Goel
