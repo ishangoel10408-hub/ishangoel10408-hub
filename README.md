@@ -79,8 +79,8 @@
 <div align="center">
 
 <img
-  src="https://github-profile-trophy-fork-two.vercel.app/?username=ishangoel10408-hub&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7"
-  alt="Ishan's GitHub Trophies"
+  src="https://github-profile-trophy-liard-delta.vercel.app/?username=ishangoel10408-hub&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7"
+  alt="Ishan Goel GitHub Trophies"
 />
 
 </div>
