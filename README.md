@@ -73,6 +73,20 @@
 
 ---
 
+## 🌌 3D Contribution Calendar
+
+<div align="center">
+
+<img 
+  src="./profile-3d-contrib/profile-night-rainbow.svg"
+  width="100%"
+  alt="Ishan Goel 3D Contribution Calendar"
+/>
+
+</div>
+
+---
+
 ## 🏆 Developer Overview
 
 <div align="center">
