@@ -1,21 +1,18 @@
 <p align="center">
-  <img src="./Neon%20Tech%20Portfolio%20Banner.png" width="100%" alt="Ishan Goel GitHub Banner"/>
+  <img src="./github-banner.png" width="100%" alt="Ishan Goel GitHub Banner"/>
 </p>
 
 <div align="center">
 
-# 👋 Hey, I'm Ishan Goel
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=7AA2F7&center=true&vCenter=true&width=650&lines=%F0%9F%A7%A0+Learning+Data+Structures+%26+Algorithms;%F0%9F%90%8D+Learning+Python;%F0%9F%92%BB+Strengthening+Programming+Fundamentals;%F0%9F%94%A5+Building+Consistency+Through+Coding;%F0%9F%9A%80+Exploring+Computer+Science" />
 
-### 💻 B.Tech CSE Student • Programmer • Problem Solver
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=7AA2F7&center=true&vCenter=true&width=650&lines=%F0%9F%A7%A0+Learning+Data+Structures+%26+Algorithms;%F0%9F%90%8D+Learning+Python;%F0%9F%92%BB+Strengthening+Programming+Fundamentals;%F0%9F%94%A5+Building+Consistency+Through+Coding;%F0%9F%9A%80+Exploring+Computer+Science" />
-
-<br/><br/>
+<br/>
 
 <img src="https://komarev.com/ghpvc/?username=ishangoel10408-hub&label=PROFILE+VIEWS&style=for-the-badge&color=7aa2f7" />
 
 </div>
 
+<br/>
 
 ## ⚡ Tech Stack
 
