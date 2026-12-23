@@ -110,7 +110,6 @@
 <div align="center">
 
 ### 🏥 MEDVAULT
-**Team Project** 🤝
 
 <a href="https://github.com/ishangoel10408-hub/MEDVAULT">
   <img
@@ -123,7 +122,6 @@
 <br/><br/>
 
 ### ☕ Wanderoot Cafe
-**Team Project • 5–6 Contributors** 🤝
 
 <a href="https://github.com/MayankPradhan-hub/Wanderoot-Cafe">
   <img
