@@ -109,26 +109,30 @@
 
 <div align="center">
 
-<a href="https://github.com/ishangoel10408-hub/100-days-of-code">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ishangoel10408-hub&repo=100-days-of-code&theme=tokyonight&hide_border=true" />
+### 🏥 MEDVAULT
+**Team Project** 🤝
+
+<a href="https://github.com/ishangoel10408-hub/MEDVAULT">
+  <img
+    src="https://github-readme-stats.vercel.app/api/pin/?username=ishangoel10408-hub&repo=MEDVAULT&theme=tokyonight&hide_border=true"
+    width="70%"
+    alt="MEDVAULT"
+  />
 </a>
 
-<a href="https://github.com/ishangoel10408-hub/Student-Record-AI-C">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ishangoel10408-hub&repo=Student-Record-AI-C&theme=tokyonight&hide_border=true" />
+<br/><br/>
+
+### ☕ Wanderoot Cafe
+**Team Project • 5–6 Contributors** 🤝
+
+<a href="https://github.com/MayankPradhan-hub/Wanderoot-Cafe">
+  <img
+    src="https://github-readme-stats.vercel.app/api/pin/?username=MayankPradhan-hub&repo=Wanderoot-Cafe&theme=tokyonight&hide_border=true"
+    width="70%"
+    alt="Wanderoot Cafe"
+  />
 </a>
 
 </div>
-
-<br/>
 
 ---
-
-<div align="center">
-
-### 💭 Code • Learn • Build • Repeat
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=gradient&section=footer" width="100%" />
-
-</div>
