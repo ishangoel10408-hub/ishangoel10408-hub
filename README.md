@@ -46,7 +46,19 @@
 
 ---
 
+## 📈 Contribution Activity
 
+<div align="center">
+
+<img
+  src="https://github-act-graph.rodriaum.com/graph?username=ishangoel10408-hub&theme=tokyo-night&hide_border=true&area=true"
+  width="100%"
+  alt="Ishan's GitHub Activity Graph"
+/>
+
+</div>
+
+---
 
 ## 🐍 My Contribution Graph
 
@@ -62,7 +74,18 @@
 
 ---
 
+## 🏆 GitHub Achievements
 
+<div align="center">
+
+<img
+  src="https://github-profile-trophy-fork-two.vercel.app/?username=ishangoel10408-hub&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7"
+  alt="Ishan's GitHub Trophies"
+/>
+
+</div>
+
+---
 
 ## 🚀 Featured Projects
 
